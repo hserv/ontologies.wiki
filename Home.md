@@ -1,3 +1,3 @@
 Welcome to the ontologies wiki!
 
-# Meeting Announcements
+# [Meeting Announcements](https://github.com/hserv/ontologies/wiki/Meetings)
