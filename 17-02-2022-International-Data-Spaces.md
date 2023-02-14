@@ -3,7 +3,7 @@
 W3C Human Services Ontology Full Group Meeting
 Friday, February 17 · 11:00am – 12:00pm EST
 
-Join us this month forInternational Date Spaces!
+Join us this month for International Data Spaces!
 
 Google Meet joining info
 Video call link: https://meet.google.com/ngp-aoxf-wne
